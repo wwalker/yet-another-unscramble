@@ -1,4 +1,4 @@
-WORDLIST = q%(
+WORDLIST = %w(
 aaa
 aah
 aahed

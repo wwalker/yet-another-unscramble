@@ -35,8 +35,9 @@ class Unscramble
 end
 
 STDERR.puts Time.utc.to_s("%s.%N")
+require "./words.cr"
 # WORDLIST = File.read("/usr/share/dict/words").lines
-WORDLIST = {{ read_file("#{__DIR__}/../files/words").lines }}
+# WORDLIST = {{ read_file("#{__DIR__}/../files/words").lines }}
 STDERR.puts Time.utc.to_s("%s.%N")
 Unscramble.new.run
 STDERR.puts Time.utc.to_s("%s.%N")
