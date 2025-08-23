@@ -1,0 +1,9 @@
+*.orig
+*.zip
+.*.swp
+.*~
+.DS_Store
+.crystal/
+.shards/
+/bin
+/lib

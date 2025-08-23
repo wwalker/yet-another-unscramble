@@ -1,0 +1,19 @@
+name: unscramble
+version: 0.1.2
+
+authors:
+  - Wayne Walker <waywalke@solid-constructs.com>
+  - Jaime Fournier <jaimef@linbsd.org>
+
+targets:
+  unscramble:
+    main: src/unscramble.cr
+
+dependencies:
+  shard:
+    github: maiha/shard.cr
+    version: 1.0.0
+
+crystal: 1.9.2
+
+license: MIT
