@@ -1,15 +1,17 @@
+require "./words.cr"
+
 class Unscramble
   @letters = [] of Char
   @matches = [] of String
 
   def initialize
-    STDERR.puts Time.utc.to_s("%s.%N")
-    @wordlist = Array(String).new(400000)
-    STDERR.puts Time.utc.to_s("%s.%N")
-    x = 0
-    STDERR.puts x
-      @wordlist << File.read("/usr/share/dict/words").lines
-      puts @wordlist.size
+    # STDERR.puts Time.utc.to_s("%s.%N")
+    # @wordlist = Array(String).new(400000)
+    # STDERR.puts Time.utc.to_s("%s.%N")
+    # x = 0
+    # STDERR.puts x
+    #   @wordlist << File.read("/usr/share/dict/words").lines
+    #   puts @wordlist.size
     STDERR.puts Time.utc.to_s("%s.%N")
     @letters = ARGV[0].chars.to_a
     STDERR.puts Time.utc.to_s("%s.%N")
