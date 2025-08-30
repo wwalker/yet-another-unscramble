@@ -9,7 +9,7 @@ class Unscramble
 
   def initialize
     lts "init array"
-    @wl = Array(String).new(400000)
+    @wl = Array(String).new
     lts "load file"
     File.read("#{__DIR__}/../files/words").each_line do |l|
       @wl << l.chomp
